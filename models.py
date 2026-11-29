@@ -11,8 +11,8 @@ def generate_uuid():
 shared_notes = Table(
     "shared_notes", # shared notes
     Base.metadata,
-    Column("user_id", String, ForeignKey("users.id"), primary_key=True),
-    Column("note_id", String, ForeignKey("notes.id"), primary_key=True),
+    Column("user_id", String, ForeignKey("users.id"), primary_key=True), # user id column
+    Column("note_id", String, ForeignKey("notes.id"), primary_key=True), # note id column
 )
 
 
