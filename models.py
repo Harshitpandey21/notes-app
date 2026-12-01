@@ -19,7 +19,7 @@ shared_notes = Table(
 class User(Base):
     __tablename__ = "users" # table name = users
 
-    id = Column(String, primary_key=True, default=generate_uuid)
+    id = Column(String, primary_key=True, default=generate_uuid) # id
     email = Column(String, unique=True, nullable=False, index=True)
     hashed_password = Column(String, nullable=False)
     created_at = Column(DateTime(timezone=True), server_default=func.now()) # created at
