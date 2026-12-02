@@ -21,7 +21,7 @@ class User(Base):
 
     id = Column(String, primary_key=True, default=generate_uuid) # id
     email = Column(String, unique=True, nullable=False, index=True)
-    hashed_password = Column(String, nullable=False)
+    hashed_password = Column(String, nullable=False) # hashed password
     created_at = Column(DateTime(timezone=True), server_default=func.now()) # created at
 
     notes = relationship("Note", back_populates="owner", cascade="all, delete-orphan")
