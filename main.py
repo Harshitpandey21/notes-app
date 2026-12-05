@@ -92,7 +92,7 @@ def login(payload: schemas.LoginRequest, db: Session = Depends(get_db)):
 def get_all_notes(
     page: int = Query(1, ge=1, description="Page number"),
     page_size: int = Query(20, ge=1, le=100, description="Results per page"),
-    current_user: models.User = Depends(get_current_user),
+    current_user: models.User = Depends(get_current_user), # current user
     db: Session = Depends(get_db),
 ):
     """
