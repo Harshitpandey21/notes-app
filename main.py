@@ -45,7 +45,7 @@ def about():
                 "Users can pin important notes so they always appear at the top of GET /notes. "
                 "Chosen because it mirrors real-world note apps like Google Keep and adds "
                 "immediate practical value with minimal complexity."
-            ),
+            ),# Note pinning feature
             "Full-text Search": (
                 "GET /search?q=keyword searches both title and content of notes the user "
                 "owns or has access to. Chosen because it becomes essential as a user's "
