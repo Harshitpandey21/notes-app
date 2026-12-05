@@ -54,7 +54,7 @@ def about():
             "Pagination": (
                 "GET /notes supports ?page= and ?page_size= query parameters. "
                 "Chosen to keep large responses fast and prevent memory issues at scale."
-            ),
+            ),# pagination
         },
     }
 
