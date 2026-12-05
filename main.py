@@ -50,7 +50,7 @@ def about():
                 "GET /search?q=keyword searches both title and content of notes the user "
                 "owns or has access to. Chosen because it becomes essential as a user's "
                 "note count grows."
-            ),
+            ), # Full text search
             "Pagination": (
                 "GET /notes supports ?page= and ?page_size= query parameters. "
                 "Chosen to keep large responses fast and prevent memory issues at scale."
