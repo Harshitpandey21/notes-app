@@ -16,7 +16,7 @@ shared_notes = Table(
 )
 
 
-class User(Base):
+class User(Base): # class user 
     __tablename__ = "users" # table name = users
 
     id = Column(String, primary_key=True, default=generate_uuid) # id
