@@ -7,7 +7,7 @@ class RegisterRequest(BaseModel):
     password: str   #password
 
     @field_validator("password")
-    @classmethod
+    @classmethod #classmethod
     def password_strength(cls, v):
         if len(v) < 6:
             raise ValueError("Password must be at least 8 characters long")
