@@ -1,7 +1,7 @@
 from sqlalchemy import create_engine
 from sqlalchemy.ext.declarative import declarative_base
 from sqlalchemy.orm import sessionmaker
-import os
+import os # import os
 
 DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./notes.db") # SQLite database URL
 
