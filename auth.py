@@ -22,7 +22,7 @@ def hash_password(password: str) -> str:
 
 
 def verify_password(plain: str, hashed: str) -> bool:
-    return pwd_context.verify(plain, hashed)
+    return pwd_context.verify(plain, hashed) # verify password function
 
 
 def create_access_token(data: dict) -> str:
