@@ -65,7 +65,7 @@ def register(payload: schemas.RegisterRequest, db: Session = Depends(get_db)):
     if existing:
         raise HTTPException(
             status_code=status.HTTP_409_CONFLICT,
-            detail="A user with this email already exists",
+            detail="A user with this email already exists", # detail
         )
     user = models.User(
         email=payload.email, # email
