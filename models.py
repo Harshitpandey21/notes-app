@@ -28,7 +28,7 @@ class User(Base): # class user
     shared_notes = relationship("Note", secondary=shared_notes, back_populates="shared_with")
 
 
-class Note(Base):
+class Note(Base): # Note class
     __tablename__ = "notes" # table name 
 
     id = Column(String, primary_key=True, default=generate_uuid) # id
