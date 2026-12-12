@@ -6,7 +6,7 @@ from typing import List, Optional
 import json
 
 from database import engine, get_db
-import models, schemas
+import models, schemas # import models, schemas
 from auth import (
     hash_password, # hash password
     verify_password,# verify password
