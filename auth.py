@@ -7,7 +7,7 @@ from sqlalchemy.orm import Session
 import os
 
 from database import get_db
-import models
+import models # import models
 
 SECRET_KEY = os.getenv("SECRET_KEY", "changeme-use-a-real-secret-in-production-please") # secret key should be unique
 ALGORITHM = "HS256" # HS256 Algorithm
