@@ -19,7 +19,7 @@ class LoginRequest(BaseModel): # Login request class
     password: str # password
 
 
-class TokenResponse(BaseModel):
+class TokenResponse(BaseModel): # Token response class
     access_token: str # access token
     token_type: str = "bearer" # token type
 
