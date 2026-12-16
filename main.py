@@ -150,7 +150,7 @@ def create_note(
 
 @app.put("/notes/{note_id}", response_model=schemas.NoteResponse, tags=["Notes"])
 def update_note(
-    note_id: str,
+    note_id: str, # note_id
     payload: schemas.NoteUpdate,
     current_user: models.User = Depends(get_current_user),
     db: Session = Depends(get_db),
