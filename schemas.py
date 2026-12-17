@@ -24,7 +24,7 @@ class TokenResponse(BaseModel): # Token response class
     token_type: str = "bearer" # token type
 
 
-class NoteCreate(BaseModel):
+class NoteCreate(BaseModel):# Note create class
     title: str # title
     content: str # content
 
