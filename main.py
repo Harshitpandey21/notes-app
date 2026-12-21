@@ -5,7 +5,7 @@ from sqlalchemy import or_
 from typing import List, Optional
 import json # import json
 
-from database import engine, get_db
+from database import engine, get_db # import engine
 import models, schemas # import models, schemas
 from auth import (
     hash_password, # hash password
