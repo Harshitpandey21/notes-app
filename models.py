@@ -2,7 +2,7 @@ from sqlalchemy import Column, String, Text, DateTime, ForeignKey, Table, Boolea
 from sqlalchemy.orm import relationship
 from sqlalchemy.sql import func
 import uuid # import uuid
-from database import Base
+from database import Base # import Base 
 
 
 def generate_uuid():
