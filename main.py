@@ -14,7 +14,7 @@ from auth import (
     get_current_user, # get current user
 )
 
-models.Base.metadata.create_all(bind=engine)
+models.Base.metadata.create_all(bind=engine) #models.basedata
 
 app = FastAPI(
     title="Notes App API", # title
