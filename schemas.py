@@ -1,5 +1,5 @@
 from pydantic import BaseModel, EmailStr, field_validator
-from datetime import datetime
+from datetime import datetime # import datetime
 from typing import Optional
 
 class RegisterRequest(BaseModel):
