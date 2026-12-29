@@ -6,7 +6,7 @@ from fastapi.security import HTTPBearer, HTTPAuthorizationCredentials
 from sqlalchemy.orm import Session # import session
 import os # import os
 
-from database import get_db
+from database import get_db # import get_db function
 import models # import models
 
 SECRET_KEY = os.getenv("SECRET_KEY", "changeme-use-a-real-secret-in-production-please") # secret key should be unique
